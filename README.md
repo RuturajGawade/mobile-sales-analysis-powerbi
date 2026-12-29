@@ -1,14 +1,14 @@
-# Mobile Sales Analysis Dashboard | Power BI
+# Mobile Sales Analysis | Power BI & PostgreSQL
 
-An interactive mobile sales analysis dashboard built using Microsoft Power BI as part of my hands-on learning journey.
+An interactive mobile sales analysis project developed using Microsoft Power BI and PostgreSQL as part of my hands-on learning journey in data analytics.
 
-![Dashboard Preview](dashboard_overview.png)
+![Mobile Sales Dashboard](dashboard_overview.png)
 
 ## Project Overview
 
 This project explores mobile phone sales performance across brands, models, cities, months, payment methods and customer ratings.
 
-The dashboard transforms transaction-level data into visual insights using KPI cards, charts, tables and interactive slicers.
+It combines interactive Power BI visualisation with SQL-based business analysis to explore transaction-level sales data.
 
 ## Dataset Overview
 
@@ -19,6 +19,8 @@ The dashboard transforms transaction-level data into visual insights using KPI c
 - Cities: 19
 - Time period: January–December
 
+**Dataset source:** [Mobile Sales Data – Satish Dhawale](https://github.com/SatishDhawale/Power_BI_Dashboard)
+
 ## Key Performance Indicators
 
 | Metric | Value |
@@ -28,7 +30,7 @@ The dashboard transforms transaction-level data into visual insights using KPI c
 | Transactions | 4K |
 | Average Price | 40K |
 
-## Dashboard Features
+## Power BI Dashboard Features
 
 - **Sales by City:** Geographical analysis of mobile sales.
 - **Monthly Quantity Trends:** Monthly comparison of units sold.
@@ -38,7 +40,7 @@ The dashboard transforms transaction-level data into visual insights using KPI c
 - **Mobile Model Analysis:** Sales comparison across mobile models.
 - **Day-wise Sales:** Analysis of sales across weekdays.
 
-## Interactive Filters
+### Interactive Filters
 
 - Mobile Model
 - Payment Method
@@ -46,34 +48,18 @@ The dashboard transforms transaction-level data into visual insights using KPI c
 - Day Name
 - Month
 
-## Tools Used
-
-- Microsoft Power BI
-- Microsoft Excel
-
-## Learning Outcomes
-
-This project was developed by following a YouTube tutorial as part of my Power BI learning journey.
-
-Through this project, I practised:
-- Creating interactive dashboards.
-- Building KPI cards and visualisations.
-- Working with slicers and filters.
-- Exploring sales performance across different business dimensions.
-- Presenting data through business intelligence reports.
-
 ## SQL Analysis Using PostgreSQL
 
 Alongside the Power BI dashboard, I used PostgreSQL to perform SQL-based analysis on the mobile sales dataset.
 
 ### Business Questions Explored
 
-- Overall sales performance and average selling price.
-- Revenue and quantity comparison across mobile brands.
-- City-wise sales contribution to total revenue.
-- Monthly sales and quantity trends.
-- Payment method preferences.
-- Customer rating distribution.
+- What is the overall sales performance?
+- Which mobile brands generate the highest revenue?
+- Which cities contribute most to total sales?
+- How do sales change month by month?
+- Which payment methods are most commonly used?
+- What does the customer rating distribution look like?
 
 ### SQL Concepts Used
 
@@ -84,23 +70,28 @@ Alongside the Power BI dashboard, I used PostgreSQL to perform SQL-based analysi
 - NULLIF and ROUND
 - Percentage contribution calculations
 
-### Project Files
-
-`sql-analysis/mobile_sales_analysis.sql`
-
-The SQL queries are organised around business questions to demonstrate practical data analysis using PostgreSQL.
-
 ### SQL Source Code
 
-Explore the complete PostgreSQL analysis:
+[View PostgreSQL Analysis](sql_analysis/mobile_sales_analysis.sql)
 
-[View SQL Analysis](sql_analysis/mobile_sales_analysis.sql)
+## Tools & Technologies
 
-The script contains business-focused queries covering sales performance, brand comparison, city-wise revenue, monthly trends, payment methods and customer ratings.
+- Microsoft Power BI
+- PostgreSQL
+- Microsoft Excel
 
-### Dataset Source
+## Learning Outcomes
 
-(https://github.com/SatishDhawale/Power_BI_Dashboard/blob/main/Mobile%20Sales%20Data.xlsx)
+This dashboard was initially developed by following a YouTube tutorial as part of my Power BI learning journey.
+
+Through this project and additional SQL practice, I worked on:
+
+- Creating interactive dashboards.
+- Building KPI cards and visualisations.
+- Working with slicers and filters.
+- Writing SQL queries for business analysis.
+- Analysing sales performance across different business dimensions.
+- Presenting data through business intelligence reports.
 
 ## Author
 
@@ -108,3 +99,4 @@ The script contains business-focused queries covering sales performance, brand c
 
 - GitHub: [RuturajGawade](https://github.com/RuturajGawade)
 - LinkedIn: [Connect with me](https://www.linkedin.com/in/ruturaj-gawade-9857642a4/)
+
