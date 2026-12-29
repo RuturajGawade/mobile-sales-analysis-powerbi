@@ -62,6 +62,34 @@ Through this project, I practised:
 - Exploring sales performance across different business dimensions.
 - Presenting data through business intelligence reports.
 
+## SQL Analysis Using PostgreSQL
+
+Alongside the Power BI dashboard, I used PostgreSQL to perform SQL-based analysis on the mobile sales dataset.
+
+### Business Questions Explored
+
+- Overall sales performance and average selling price.
+- Revenue and quantity comparison across mobile brands.
+- City-wise sales contribution to total revenue.
+- Monthly sales and quantity trends.
+- Payment method preferences.
+- Customer rating distribution.
+
+### SQL Concepts Used
+
+- SELECT and aggregate functions
+- GROUP BY and ORDER BY
+- CASE WHEN statements
+- Scalar subqueries
+- NULLIF and ROUND
+- Percentage contribution calculations
+
+### Project Files
+
+`sql-analysis/mobile_sales_analysis.sql`
+
+The SQL queries are organised around business questions to demonstrate practical data analysis using PostgreSQL.
+
 ## Author
 
 **Ruturaj Gawade**
